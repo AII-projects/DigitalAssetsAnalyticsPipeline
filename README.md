@@ -4,7 +4,9 @@
 
 A local-first, open-source streaming analytics pipeline for real-time digital asset market data using the free Kraken WebSocket trade feed. Trades are normalized and serialized using Avro (schema-enforced), streamed through Kafka, aggregated into OHLCV candles with PySpark Structured Streaming, stored in TimescaleDB/Postgres, modeled with dbt, and visualized in Power BI.
 
+[Watch the 30-second demo from Kraken trades to Power BI](./DigitalAssetsAnalyticsPipeline.mp4)
 
+Music by [Sascha Ende](https://ende.app/), *Happy Beats / Business Moves Vol. 9* ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Excerpt trimmed and faded.
 
 This project demonstrates:
 
